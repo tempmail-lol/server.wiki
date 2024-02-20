@@ -120,7 +120,7 @@ Get an inbox's emails from a token.
 #### Returns
 | JSON field   | Type      | Description                                                  |
 |--------------|-----------|--------------------------------------------------------------|
-| inbox        | Email[]   | Array of Email objects                                       |
+| emails       | Email[]   | Array of Email objects                                       |
 | expired      | boolean   | `true` if the inbox has expired, `false` otherwise           |
 | invalid      | boolean   | `true` if the token is invalid, `false` otherwise            |
 
