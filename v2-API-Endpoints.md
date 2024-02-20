@@ -58,7 +58,7 @@ No new time can be added to legacy accounts; however, [you can merge legacy acco
 
 # API Types
 
-API Types haven't changed a whole lot.
+API Types haven't changed since v1.
 
 ## Email Object
 | Field        | Type      | Description                                        |
