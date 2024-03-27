@@ -29,4 +29,4 @@ Now, go to your DNS provider.
 | *.mail.example.com  | `tmmx.example.com`        | MX        | The MX record.  Make sure this covers the same wildcard as the TXT record.    |
 | tmmx.example.com    | [see below]               | A OR AAAA | The IP address of our email server, obtained from the website.                |
 
-For other the A or AAAA record (if yours is IPv4 or IPv6), login to your account on https://accounts.tempmail.lol to obtain the IP address.
+For the A or AAAA record (if yours is IPv4 or IPv6), login to your account on https://accounts.tempmail.lol to obtain the IP address.
