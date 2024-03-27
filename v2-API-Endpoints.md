@@ -161,6 +161,18 @@ You will add this to a TXT record named `[UUID].yourdomain.com` with the value o
 
 \* this will only clear inboxes which are to this address, and will not clear the rest of the inbox.  Your inbox may still fill up to either the 300 email limit or 16 MB limit, whichever comes first.
 
+### POST /wildcard
+
+Requires authorization.  No parameters or data for this method.
+
+#### Returns on success (200)
+| JSON field   | Type      | Description                                                                             |
+|--------------|-----------|-----------------------------------------------------------------------------------------|
+| status       | string    | Always default to "OK" on success.                                                      |
+| record_value | string    | A string starting with "tempmail-wc-" that will be the value of the txt record to add.  |
+
+See the wildcard setup on the right for more information.
+
 ### GET /private_webhook
 
 **You need TempMail Ultra to use Private Webhooks**.
@@ -228,18 +240,6 @@ With the following POST data:
 | JSON field   | Type      | Description                                                                             |
 |--------------|-----------|-----------------------------------------------------------------------------------------|
 | status       | string    | Success message, either if the webhook did not exist or if it was successfully deleted. |
-
-### POST /wildcard
-
-Requires authorization.  No parameters or data for this method.
-
-#### Returns on success (200)
-| JSON field   | Type      | Description                                                                             |
-|--------------|-----------|-----------------------------------------------------------------------------------------|
-| status       | string    | Always default to "OK" on success.                                                      |
-| record_value | string    | A string starting with "tempmail-wc-" that will be the value of the txt record to add.  |
-
-See the wildcard setup on the right for more information.
 
 ## Misc Endpoints
 
