@@ -229,6 +229,17 @@ With the following POST data:
 |--------------|-----------|-----------------------------------------------------------------------------------------|
 | status       | string    | Success message, either if the webhook did not exist or if it was successfully deleted. |
 
+### POST /wildcard
+
+Requires authorization.  No parameters or data for this method.
+
+#### Returns on success (200)
+| JSON field   | Type      | Description                                                                             |
+|--------------|-----------|-----------------------------------------------------------------------------------------|
+| status       | string    | Always default to "OK" on success.                                                      |
+| record_value | string    | A string starting with "tempmail-wc-" that will be the value of the txt record to add.  |
+
+See the wildcard setup on the right for more information.
 
 ## Misc Endpoints
 
