@@ -10,6 +10,9 @@ First, send a POST request to `https://api.tempmail.lol/v2/wildcard`, with the A
 const r = await fetch("https://api.tempmail.lol/v2/wildcard", {
     method: "POST",
     body: "", //empty for this endpoint
+    headers: {
+        "Authorization": "Bearer tm.1234567890.abcdefghijklmnopqrstuvwxyz",
+    },
 });
 
 console.log(await r.text());
