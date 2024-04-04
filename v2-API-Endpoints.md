@@ -28,13 +28,13 @@ These expiration dates do not apply to custom domain inboxes.
 
 ### Custom Domain Inbox Size
 
-Custom Domains have an inbox size of 300 emails, or 16 MB, whichever comes first.
+Custom Domains have an inbox size of 500 emails.
 
 Custom Domain Inboxes may be erased after one month of last check to protect user's privacy (and to free up storage).
 
 ## Authorization
 
-First, you **do not need an API key to use the free tier**; however, you will need either an API Key or a legacy ID/Token to use TempMail Plus or Ultra.
+First, you **do not need an API key to use the free tier**; however, you will need either an API Key (or a legacy ID/Token) to use TempMail Plus or Ultra.
 
 ### Using an API Key
 
@@ -163,6 +163,8 @@ You will add this to a TXT record named `[UUID].yourdomain.com` with the value o
 
 ### POST /wildcard
 
+You can also get this value on https://accounts.tempmail.lol.  Behind the scenes, this is what it calls.
+
 Requires authorization.  No parameters or data for this method.
 
 #### Returns on success (200)
@@ -255,7 +257,7 @@ Get statistics for the server.  This is what is displayed on the homepage of the
 | total_inboxes     | number    | Total amount of inboxes created (since Feb 17 2024) |
 | clients_connected | number    | Total amount of active inboxes                      |
 
-This updates once every 10 seconds.
+This updates once every 10-15 seconds.
 
 ### POST /community
 
