@@ -161,7 +161,7 @@ You will add this to a TXT record named `[UUID].yourdomain.com` with the value o
 | domain          | string    | The domain to check               |
 | to              | ?string   | address to use to filter emails\* |
 
-\* this will only clear inboxes which are to this address, and will not clear the rest of the inbox.  Your inbox may still fill up to either the 300 email limit or 16 MB limit, whichever comes first.
+\* this will only clear inboxes which are to this address, and will not clear the rest of the inbox.  Your inbox may still fill up to the 500 email limit.
 
 ### POST /wildcard
 
