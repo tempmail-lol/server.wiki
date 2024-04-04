@@ -4,6 +4,8 @@ The TempMail v2 API is different from v1, so please read carefully before upgrad
 
 ## Starting January 1st 2025, v2 will be the default version.
 
+## Base URL: https://api.tempmail.lol
+
 ## Discord Server
 
 Feel free to join the [Discord Server](https://discord.gg/Wj2w8z34Es) if you need help with anything API related.  Email us if you need assistance with
