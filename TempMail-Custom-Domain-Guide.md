@@ -39,7 +39,7 @@ Authorization: Bearer tm.123456789.examplekey
 
 ## Method one: return ALL emails
 To return ALL email addresses (keep in mind, large inboxes can result in API request times up to 20 seconds or longer), request the following:
-**GET https://api.tempmail.lol/v2/custom?domain=yourdomain.com***
+**GET https://api.tempmail.lol/v2/custom?domain=yourdomain.com**
 
 This will return an array of emails.
 
