@@ -63,6 +63,8 @@ Will return:
   "token": "<random token used to access>"
 ```
 
+#### Only your account can access your domain, verified using the TXT records.
+
 Note that there is no random suffix.  You can create any address you want on your own custom domain.  If it expires, you will no longer receive emails; however, you can re-create it as long as you own the domain and have an active subscription.
 
 If you create an address which already exists, the existing address will be returned with the same token, and the expiration time will be updated according to your subscription.
