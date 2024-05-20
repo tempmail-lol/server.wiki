@@ -2,6 +2,8 @@
 
 The TempMail v2 API is different from v1, so please read carefully before upgrading.
 
+## NEW CUSTOM DOMAINS: Please use the [new custom domain method](https://github.com/tempmail-lol/server/wiki/TempMail-Custom-Domain-Guide)
+
 ## Starting January 1st 2025, v2 will be the default version.
 
 ## Base URL: https://api.tempmail.lol
