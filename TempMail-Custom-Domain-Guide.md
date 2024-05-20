@@ -27,7 +27,7 @@ To do this, you will need to find the records for setting up your Custom Domain 
 2. Click on "Get Wildcard Value"
 3. Follow https://github.com/tempmail-lol/server/wiki/Wildcard-Custom-Domains to setup the wildcard.
 
-# Step two: choose access method
+# Step two: create inboxes
 As of April 5th 2024, TempMail offers two different ways of accessing your Custom Domain emails, one creates a single inbox for your domain, the other returns EVERY email on your custom domain.
 
 Make sure you are authorized for each request with your API key on the dashboard:
@@ -37,14 +37,7 @@ Authorization: Bearer tm.123456789.examplekey
 ```
 (the actual API key will be much longer).
 
-## Method one (OLD): return ALL emails
-To return ALL email addresses (keep in mind, large inboxes can result in API request times up to 20 seconds or longer), request the following:
-**GET https://api.tempmail.lol/v2/custom?domain=yourdomain.com**
-
-This will return an array of emails.
-
-## Method two: create single inbox
-To make this as simple as possible, you can use the existing `POST /v2/inbox/create` endpoint.
+To create an inbox with your domain, you can use the existing `POST /v2/inbox/create` endpoint.
 
 Here's an example:\
 **POST https://api.tempmail.lol/v2/inbox/create***
