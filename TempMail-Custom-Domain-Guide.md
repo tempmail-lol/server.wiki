@@ -54,6 +54,7 @@ Will return:
 {
   "address": "optional-prefix@yourdomain.com",
   "token": "<random token used to access>"
+}
 ```
 
 #### Only your account can access your domain, verified using the TXT records.
