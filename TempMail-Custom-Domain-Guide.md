@@ -40,7 +40,7 @@ Authorization: Bearer tm.123456789.examplekey
 To create an inbox with your domain, you can use the existing `POST /v2/inbox/create` endpoint.
 
 Here's an example:\
-**POST https://api.tempmail.lol/v2/inbox/create***
+**POST https://api.tempmail.lol/v2/inbox/create**
 With data:
 ```
 {
