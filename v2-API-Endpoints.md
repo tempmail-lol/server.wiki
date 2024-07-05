@@ -97,9 +97,7 @@ Create an inbox with optional POST parameters as JSON data.
 | community    | ?boolean  | `true` to use community, `false` otherwise (default false)   |
 | prefix       | ?string   | Prefix of the email address to make                          |
 
-This gets asked a lot.  DO NOT USE YOUR CUSTOM DOMAIN IN THIS DOMAIN FIELD!!!  You will use a different
-endpoint to get custom domains.  If you want to use your own domain as a community domain, please add it
-to community domains here: https://tempmail.lol/add-community.html
+You may also use a custom domain in this field if you have configured it for v2 custom domains.
 
 #### Returns on success (201)
 | JSON field   | Type      | Description                                                  |
