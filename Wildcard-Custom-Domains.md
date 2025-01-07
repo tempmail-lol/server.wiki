@@ -4,24 +4,9 @@ Starting March 26th 2024, you can setup wildcards on your custom domains.  This 
 
 ## API methods referenced are only available on v2.
 
-### OPTION 1: Get the value on your accounts page
+### Get the value on your accounts page
 
 Visit https://accounts.tempmail.lol/ and click Get Wildcard Value to get the value you need.
-
-### OPTION 2: API
-First, send a POST request to `https://api.tempmail.lol/v2/wildcard`, with the Authorization header containing your API Key before Bearer, something like this:
-
-```js
-const r = await fetch("https://api.tempmail.lol/v2/wildcard", {
-    method: "POST",
-    body: "", //empty for this endpoint
-    headers: {
-        "Authorization": "Bearer tm.1234567890.abcdefghijklmnopqrstuvwxyz",
-    },
-});
-
-console.log(await r.text());
-```
 
 The result should contain the `record_value`.  Save this value, it will be something like `tempmail-wc-<random chars>`.  If you lose it, you will need to call the endpoint again.
 
